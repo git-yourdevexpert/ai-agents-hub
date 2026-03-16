@@ -37,15 +37,9 @@ Additional AI development tools may be supported in the future.
 ```
 ai-agents-hub
 │
-├── agents
-│   ├── wordpress
-│   ├── webflow
-│   ├── integrations
-│   └── general
+├── general
 │
-├── prompts
-│
-├── templates
+├── wordpress
 │
 ├── docs
 │
@@ -54,15 +48,19 @@ ai-agents-hub
 
 ### Directory Details
 
-**agents/**
-Contains platform-specific agents used by AI tools.
+**general/**
+Contains general-purpose AI agents that are not tied to a specific platform.
 
 Examples:
+* Code reviewing
+* Debugging
 
-* WordPress development agents
-* Webflow CMS agents
-* Integration agents
-* Automation workflow agents
+**wordpress/**
+Contains WordPress-specific agents and workflows.
+
+Examples:
+* Custom block development (ACF)
+* Project-specific implementation workflows (e.g. Smile Doctors API integrations)
 
 **prompts/**
 Reusable prompts used by AI assistants for specific tasks.
@@ -84,6 +82,10 @@ Examples:
 
 **docs/**
 Documentation explaining agent usage and development guidelines.
+
+Detailed documentation:
+- [Available Agents](docs/agents.md)
+- [Available Workflows](docs/workflows.md)
 
 ---
 
@@ -141,7 +143,7 @@ Select the appropriate agent based on the platform or task and load it into your
 Example:
 
 ```
-agents/wordpress/plugin-development-agent
+wordpress/acf-blocks-developer-agent.md
 ```
 
 Each agent includes documentation explaining:
@@ -157,14 +159,14 @@ Each agent includes documentation explaining:
 When adding a new agent, follow this structure:
 
 ```
-agents/<platform>/<agent-name>
+<platform>/<agent-name>.md
 ```
 
 Example:
 
 ```
-agents/wordpress/plugin-development-agent
-agents/integrations/salesforce-api-agent
+wordpress/acf-blocks-developer-agent.md
+general/code-review-agent.md
 ```
 
 Each agent should include:
